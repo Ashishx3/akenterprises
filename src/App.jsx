@@ -180,7 +180,7 @@ const themes = {
       {/* HERO */}
       <section
         id="home"
-        className="relative min-h-screen flex items-center animate-fade justify-center overflow-hidden"
+        className="relative min-h-[85vh] flex items-center animate-fade justify-center overflow-hidden"
       >
         <img
           src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1600&auto=format&fit=crop"
@@ -230,7 +230,7 @@ const themes = {
       </section>
 
       {/* ABOUT */}
-      <section  className="animate-fade max-w-7xl mx-auto px-4 md:px-6 py-20 md:py-28 grid md:grid-cols-2 gap-16 items-center">
+      <section  className="animate-fade max-w-7xl mx-auto px-4 md:px-6 py-14 md:py-20 grid md:grid-cols-2 gap-16 items-center">
         <div>
           <h3
             className={`text-4xl md:text-5xl font-bold mb-8 ${currentTheme.text}`}
@@ -309,66 +309,69 @@ const themes = {
       </section>
 
       {/* VIDEOS */}
-      <section
-        id="work"
-        className="py-20 animate-fade md:py-28 px-4 md:px-6"
+     {/* VIDEOS */}
+<section
+  id="work"
+  className="py-14 md:py-20 px-4 md:px-6"
+>
+  <div className="max-w-6xl mx-auto">
+    <div className="text-center mb-10">
+      <h3
+        className={`text-3xl md:text-5xl font-bold mb-3 ${currentTheme.text}`}
       >
-        <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-16">
-            <h3
-              className={`text-4xl md:text-5xl font-bold mb-4 ${currentTheme.text}`}
-            >
-              Our Work Showcase
-            </h3>
+        Our Work
+      </h3>
 
-            <p className="text-slate-400 text-lg max-w-2xl mx-auto">
-              Watch our latest construction and interior projects.
+      <p className="text-slate-400 text-sm md:text-lg max-w-xl mx-auto">
+        Quick showcase of our latest projects.
+      </p>
+    </div>
+
+    {/* SMALLER VIDEO GRID */}
+    <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
+      {videos.map((video, index) => (
+        <div
+          key={index}
+          className={`group bg-white/[0.03] border ${currentTheme.border} rounded-2xl overflow-hidden`}
+        >
+          {/* SMALL VIDEO HEIGHT */}
+          <div className="relative h-[120px] sm:h-[170px] md:h-[220px] bg-black">
+            <video
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="metadata"
+              className="w-full h-full object-cover"
+            >
+              <source src={video} type="video/mp4" />
+            </video>
+
+            {/* SMALL BADGE */}
+            <div
+              className={`absolute top-2 left-2 bg-gradient-to-r ${currentTheme.button} text-black px-2 py-1 rounded-full text-[10px] font-bold`}
+            >
+              Demo
+            </div>
+          </div>
+
+          {/* SMALL TEXT */}
+          <div className="p-3 md:p-4">
+            <h4
+              className={`text-sm md:text-lg font-bold mb-1 ${currentTheme.text}`}
+            >
+              Project {index + 1}
+            </h4>
+
+            <p className="text-slate-400 text-[11px] md:text-sm leading-relaxed">
+              Premium execution & modern finishing.
             </p>
           </div>
-
-          <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-8">
-            {videos.map((video, index) => (
-              <div
-                key={index}
-                className={`group bg-white/[0.03] backdrop-blur-2xl border ${currentTheme.border} rounded-[30px] overflow-hidden shadow-2xl hover:-translate-y-2 transition duration-500`}
-              >
-                <div className="relative w-full h-[240px] sm:h-[280px] md:h-[320px] bg-black overflow-hidden">
-                  <video
-                    autoPlay
-                    muted
-                    loop
-                  
-                    playsInline
-                    preload="metadata"
-                    className="w-full h-full object-contain"
-                  >
-                    <source src={video} type="video/mp4" />
-                  </video>
-
-                  <div
-                    className={`absolute top-4 left-4 bg-gradient-to-r ${currentTheme.button} text-black px-4 py-1 rounded-full text-sm font-bold`}
-                  >
-                    Project Demo
-                  </div>
-                </div>
-
-                <div className="p-6">
-                  <h4
-                    className={`text-2xl font-bold mb-3 ${currentTheme.text}`}
-                  >
-                    Project Showcase {index + 1}
-                  </h4>
-
-                  <p className="text-slate-400 leading-relaxed">
-                    High-quality execution with luxury finishing and modern
-                    architecture.
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
         </div>
-      </section>
+      ))}
+    </div>
+  </div>
+</section>
 
       {/* STATS */}
       <section className="py-20 md:py-24 animate-fade px-4 md:px-6">
@@ -396,52 +399,52 @@ const themes = {
       </section>
 
       {/* GALLERY */}
-      <section
-        id="gallery"
-        className="py-20 md:py-28 px-4 animate-fade md:px-6 bg-black/20"
+      {/* GALLERY */}
+<section
+  id="gallery"
+  className="py-14 md:py-20 px-4 md:px-6 bg-black/20"
+>
+  <div className="max-w-6xl mx-auto">
+    <div className="text-center mb-10">
+      <h3
+        className={`text-3xl md:text-5xl font-bold mb-3 ${currentTheme.text}`}
       >
-        <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-16">
-            <h3
-              className={`text-4xl md:text-5xl font-bold mb-4 ${currentTheme.text}`}
-            >
-              Project Gallery
-            </h3>
+        Gallery
+      </h3>
 
-            <p className="text-slate-400 text-lg">
-              A glimpse into our premium projects.
+      <p className="text-slate-400 text-sm md:text-lg">
+        Some of our premium projects.
+      </p>
+    </div>
+
+    {/* SMALLER GRID */}
+    <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-5">
+      {gallery.map((img, index) => (
+        <div
+          key={index}
+          className="overflow-hidden rounded-2xl relative group"
+        >
+          <img
+            loading="lazy"
+            src={img}
+            alt="Gallery"
+            className="h-[140px] sm:h-[180px] md:h-[240px] w-full object-cover group-hover:scale-105 transition duration-500"
+          />
+
+          <div className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-3">
+            <p className="text-xs md:text-sm font-semibold">
+              Project
             </p>
           </div>
-
-          <div className="columns-1 md:columns-2 lg:columns-4 gap-6 space-y-6">
-            {gallery.map((img, index) => (
-              <div
-                key={index}
-                className="overflow-hidden rounded-[30px] relative group"
-              >
-                <img
-                  loading="lazy"
-                  decoding="async"
-                  src={img}
-                  alt="Gallery"
-                  className="w-full object-cover group-hover:scale-110 transition duration-700"
-                />
-
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition duration-500 flex items-end p-6">
-                  <p className="text-lg font-semibold">
-                    Luxury Project
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
         </div>
-      </section>
-
+      ))}
+    </div>
+  </div>
+</section>
       {/* CONTACT */}
       <section
         id="contact"
-        className="py-20 md:py-28 animate-fade px-4 md:px-6"
+        className="py-14 md:py-20 animate-fade px-4 md:px-6"
       >
         <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-14 items-start">
           <div>
@@ -470,7 +473,7 @@ const themes = {
                   Email:
                 </span>
 
-                <p>mailakEnterprise00@gmail.com</p>
+                <p>mailakenterprise00@gmail.com</p>
               </div>
 
               <div>
