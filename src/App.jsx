@@ -4,8 +4,8 @@ import toast, {Toaster} from "react-hot-toast";
 import img from "../public/images/2.jpeg"
 
 
-export default function AKEnterprisesLandingPage() {
-  const [theme, setTheme] = useState("gold");
+export default function AKEnterpriseLandingPage() {
+  const [theme, setTheme] = useState("blue");
  
 
 const {
@@ -40,25 +40,25 @@ const onSubmit = async (data) => {
   }
 };
 
-  const themes = {
-    gold: {
-      primary: "from-amber-400 via-orange-500 to-yellow-500",
-      glow: "bg-orange-500/20",
-      border: "border-orange-400/20",
-      text: "text-orange-300",
-      button: "from-orange-400 to-yellow-500",
-      shadow: "hover:shadow-[0_0_40px_rgba(255,170,0,0.25)]",
-    },
+const themes = {
+  emerald: {
+    primary: "from-emerald-400 via-teal-400 to-cyan-500",
+    glow: "bg-emerald-500/20",
+    border: "border-emerald-400/20",
+    text: "text-emerald-300",
+    button: "from-emerald-400 to-cyan-500",
+    shadow: "hover:shadow-[0_0_40px_rgba(16,185,129,0.30)]",
+  },
 
-    purple: {
-      primary: "from-fuchsia-500 via-purple-500 to-indigo-500",
-      glow: "bg-fuchsia-500/20",
-      border: "border-fuchsia-400/20",
-      text: "text-fuchsia-300",
-      button: "from-fuchsia-500 to-indigo-500",
-      shadow: "hover:shadow-[0_0_40px_rgba(168,85,247,0.35)]",
-    },
-  };
+  blue: {
+    primary: "from-sky-400 via-blue-500 to-indigo-600",
+    glow: "bg-blue-500/20",
+    border: "border-blue-400/20",
+    text: "text-blue-300",
+    button: "from-sky-400 to-indigo-500",
+    shadow: "hover:shadow-[0_0_40px_rgba(59,130,246,0.35)]",
+  },
+};
 
   const currentTheme = themes[theme];
 
@@ -140,7 +140,7 @@ const onSubmit = async (data) => {
           <h1
             className={`text-2xl md:text-3xl font-black bg-gradient-to-r ${currentTheme.primary} bg-clip-text text-transparent`}
           >
-            AK Enterprises
+            AK Enterprise
           </h1>
 
           <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
@@ -168,11 +168,11 @@ const onSubmit = async (data) => {
           {/* THEME BUTTON */}
           <button
             onClick={() =>
-              setTheme(theme === "gold" ? "purple" : "gold")
+              setTheme(theme === "blue" ? "emerald" : "blue")
             }
             className={`bg-gradient-to-r ${currentTheme.button} text-black font-bold px-4 md:px-5 py-2 rounded-full text-sm hover:scale-105 active:scale-95 transition duration-300 shadow-xl`}
           >
-            {theme === "gold" ? "Purple Mode" : "Gold Mode"}
+            {theme === "blue" ? "Emerald Mode" : "Blue Mode"}
           </button>
         </div>
       </header>
@@ -235,11 +235,11 @@ const onSubmit = async (data) => {
           <h3
             className={`text-4xl md:text-5xl font-bold mb-8 ${currentTheme.text}`}
           >
-            About AK Enterprises
+            About AK Enterprise
           </h3>
 
           <p className="text-slate-300 text-lg leading-relaxed mb-6">
-            AK Enterprises delivers innovative construction and infrastructure
+            AK Enterprise delivers innovative construction and infrastructure
             solutions with unmatched quality and modern architectural excellence.
           </p>
 
@@ -462,7 +462,7 @@ const onSubmit = async (data) => {
                   Phone:
                 </span>
 
-                <p>+91 93243 45671</p>
+                <p>+91 93243 45671 , 8433755342</p>
               </div>
 
               <div>
@@ -470,7 +470,7 @@ const onSubmit = async (data) => {
                   Email:
                 </span>
 
-                <p>mailakenterprise00@gmail.com</p>
+                <p>mailakEnterprise00@gmail.com</p>
               </div>
 
               <div>
@@ -630,7 +630,7 @@ const onSubmit = async (data) => {
 
       {/* FOOTER */}
       <footer className="border-t border-white/10 py-8 text-center text-slate-500 text-sm">
-        © 2026 AK Enterprises. All rights reserved.
+        © 2026 AK Enterprise. All rights reserved.
       </footer>
     </div>
   );
