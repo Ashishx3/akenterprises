@@ -96,11 +96,12 @@ const onSubmit = async (data) => {
   ];
 
   const videos = [
-    "/videos/1.mp4",
-    "/videos/2.mp4",
-    "/videos/3.mp4",
-    "/videos/4.mp4",
-    "/videos/5.mp4",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
    
   ];
 
@@ -469,7 +470,7 @@ const onSubmit = async (data) => {
                   Email:
                 </span>
 
-                <p>akenterprise00@gmail.com</p>
+                <p>mailakenterprise00@gmail.com</p>
               </div>
 
               <div>
